@@ -1,0 +1,11 @@
+{
+  "nome": "Spin 100",
+  "descricao": "Uma super roleta completa com milhares de funcionalidades",
+  "versao": "2.0.0",
+  "tamanho": 0.734,
+  "dependencias": ["Android 8.0+"],
+  "licenca": "MIT",
+  "url": "https://github.com/pitocoofc/k/actions/runs/49926415779/artifacts/17057254686",
+  "tags": ["utilitario", "recomendado"],
+  "foto": "https://raw.githubusercontent.com/pitocoofc/jsonviceghosting/main/icons/app.png"
+}
