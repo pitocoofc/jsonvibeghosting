@@ -1,0 +1,11 @@
+{
+  "nome": "Nome do App",
+  "descricao": "Frase curta descrevendo o que o app faz.",
+  "versao": "1.4.2",
+  "tamanho": 18.5,
+  "dependencias": ["Android 8.0+"],
+  "licenca": "MIT",
+  "url": "https://github.com/pitocoofc/jsonviceghosting/releases/download/v1.4.2/app.apk",
+  "tags": ["utilitario", "recomendado"],
+  "foto": "https://raw.githubusercontent.com/pitocoofc/jsonviceghosting/main/icons/app.png"
+}
